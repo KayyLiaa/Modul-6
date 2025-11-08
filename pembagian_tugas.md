@@ -55,7 +55,7 @@ Setiap mahasiswa wajib **mengajukan bagian** melalui _Pull Request (PR)_ sebelum
 | 25  |                           |           | Bab III - Pengujian               | Menjelaskan proses pengujian                        | Diajukan     |
 | 26  |                           |           | Bab III - Pelaporan               | Menulis tahapan pelaporan hasil                     | Diajukan     |
 | 27  |                           |           | Bab IV - Analisis Masalah         | Identifikasi kebutuhan pengguna                     | Diajukan     |
-| 28  |                           |           | Bab IV - Analisis Software        | Spesifikasi software yang digunakan                 | Diajukan     |
+| 28  | Haekal Hawaari            | 3012200333| Bab IV - Analisis Software        | Spesifikasi software yang digunakan                 | Diajukan     |
 | 29  |                           |           | Bab IV - Analisis Pengguna        | Profil dan kebutuhan pengguna                       | Diajukan     |
 | 30  |                           |           | Bab IV - UI/UX Design             | Rancangan antarmuka sistem                          | Diajukan     |
 | 31  |                           |           | Bab IV - Fitur Sistem             | Daftar fitur yang diimplementasikan                 | Diajukan     |
